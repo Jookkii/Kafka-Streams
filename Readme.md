@@ -1,0 +1,2 @@
+1. DictionaryGenerator - wysyła dane z pliku na temat kafki, aplikacja odczytuje je i zapisuje w KTable - w ten sposób realizowany jest dynamiczny słownik - wysłanie wiadomości o takim samym kluczu jak istniejący na podany temat (w pliku skonfigurowany jako stations) powoduje aktualizacje danych dotyczących słownika.
+2. Z powyższego wynika że aby aplikacja zadziałała trzeba najpierw uruchomić DictionaryGenerator - który umieści dane z pliku w temacie kafki wykorzystywanym przez GlobalKTable.
